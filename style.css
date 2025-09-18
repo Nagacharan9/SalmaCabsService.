@@ -56,3 +56,22 @@ form input {
   border-radius: 5px;
   cursor: pointer;
 }
+@media (max-width: 600px) {
+  body, html {
+    height: 100%;
+    margin: 0;
+  }
+
+  .form-box {
+    position: fixed;
+    bottom: 20px;  /* adjust as needed */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+  }
+}
+
+
