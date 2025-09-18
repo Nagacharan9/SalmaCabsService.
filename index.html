@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SalmaCabService</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>SalmaCabService</h1>
+    <p class="tagline">Your pick of rides at low prices</p>
+    <div class="form-box">
+      <form>
+        <input type="text" placeholder="Leaving from" required/>
+        <input type="text" placeholder="Going to" required/>
+        <input type="date" required/>
+        <div class="passenger-box">
+          <label>Passenger</label>
+          <button type="button" onclick="changePassenger(-1)">-</button>
+          <span id="count">1</span>
+          <button type="button" onclick="changePassenger(1)">+</button>
+        </div>
+        <button type="submit" class="search-btn">Search</button>
+      </form>
+    </div>
+  </div>
+  <script>
+    let count = 1;
+    function changePassenger(val) {
+      if (count + val >= 1 && count + val <= 7) {
+        count += val;
+        document.getElementById("count").innerText = count;
+      }
+    }
+  </script>
+</body>
+</html>
+
+
